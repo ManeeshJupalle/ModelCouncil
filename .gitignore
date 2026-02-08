@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+backend/.venv/
+
+# Build outputs
+frontend/dist/
+backend/dist/
+backend/build/
+backend/*.egg-info/
+
+# Environment & secrets
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# Claude Code
+.claude/
